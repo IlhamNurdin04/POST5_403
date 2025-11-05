@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Post5_403</string>
+
+    <!-- Tambahan baru -->
+    <string name="avatar">Foto profil</string>
+    <string name="menu_button">Tombol menu</string>
+    <string name="post_image">Gambar postingan</string>
+    <string name="story_avatar">Avatar story</string>
+    <string name="story_image">Gambar story</string>
+
+</resources>
